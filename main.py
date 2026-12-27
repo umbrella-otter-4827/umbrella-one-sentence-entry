@@ -1,12 +1,18 @@
 import os
 
-ENTRY = "In my defense, I survived a hundred drizzles and only filed for retirement when a sideways gust, a curb-deep puddle, and your sprint for the 9:03 train all clocked in at once."
+SENTENCE = (
+    "I didn't break, I heroically folded after a sideways gust shoved me "
+    "into a puddle while you sprinted for the bus and used me as a parachute, "
+    "a shield, and apparently a jousting lance."
+)
 
 
 def main():
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(ENTRY)
+    output_dir = "/output"
+    os.makedirs(output_dir, exist_ok=True)
+    output_path = os.path.join(output_dir, "entry.txt")
+    with open(output_path, "w", encoding="utf-8") as f:
+        f.write(SENTENCE)
 
 
 if __name__ == "__main__":
