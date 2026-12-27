@@ -1,3 +1,4 @@
+# Umbrella excuse entry: a personified umbrella defends itself for breaking in a storm.
 import os
 
 SENTENCE = (
